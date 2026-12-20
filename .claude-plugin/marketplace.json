@@ -1,0 +1,12 @@
+{
+  "name": "autoads",
+  "description": "AutoAds for AI agents: the connection and the working guide",
+  "owner": { "name": "AutoAds", "url": "https://auto-ads.io" },
+  "plugins": [
+    {
+      "name": "autoads",
+      "source": "./plugins/autoads",
+      "description": "Connects AutoAds (https://mcp.auto-ads.io) and teaches the agent how to work in a person's AutoAds account"
+    }
+  ]
+}

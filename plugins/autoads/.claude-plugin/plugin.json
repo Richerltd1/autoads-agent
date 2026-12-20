@@ -1,0 +1,8 @@
+{
+  "name": "autoads",
+  "version": "1.0.0",
+  "description": "Connects AutoAds (https://mcp.auto-ads.io) and teaches the agent how to work in a person's AutoAds account: briefs, pages, funnels, Facebook and Google campaigns, leads, WhatsApp, email and automations.",
+  "author": { "name": "AutoAds", "url": "https://auto-ads.io" },
+  "homepage": "https://auto-ads.io/en/claude",
+  "keywords": ["autoads", "marketing", "facebook-ads", "google-ads", "landing-pages", "mcp"]
+}
