@@ -18,7 +18,7 @@ claude plugin marketplace add Richerltd1/autoads-agent
 claude plugin install autoads@autoads
 ```
 
-Then start a new Claude Code session (or run `/reload-plugins` in the one you have open), type `/mcp`, choose `plugin:autoads:autoads` and sign in to AutoAds in the browser.
+Then start a new Claude Code session, type `/mcp`, choose `plugin:autoads:autoads` and sign in to AutoAds in the browser.
 
 ## The guide alone, for any agent that reads skills
 
